@@ -86,13 +86,13 @@ TaskManagement/
 ### Clone the repository
 
 ```bash
-git clone https://github.com/your-username/TaskManagement.git
+git clone https://github.com/your-username/Task-Management-System.git
 ```
 
 ### Move into the project
 
 ```bash
-cd TaskManagement
+cd Task-Management-System
 ```
 
 ### Install dependencies
@@ -193,15 +193,3 @@ http://127.0.0.1:5000
 - Responsive UI using Bootstrap
 
 ---
-
-## 👨‍💻 Author
-
-**Ashish Modhawala**
-
-B.Tech CSE Student
-
----
-
-## 📜 License
-
-This project is developed for educational and learning purposes.
