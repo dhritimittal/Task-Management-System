@@ -38,7 +38,7 @@ A simple **Task Management System** built using **Flask, MySQL, HTML, and CSS**.
 ## 📂 Project Structure
 
 ```
-TaskManagement/
+Task-Management-System/
 │
 ├── app.py
 ├── requirements.txt
